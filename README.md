@@ -1,6 +1,6 @@
-# quartz libc
+# mica
 
-The quartz libc is the C library and runtime for native quartz applications.
+mica is the C library and runtime for native quartz applications.
 Its ABI is part of the quartz compatibility contract. The goal is a
 smaller supported surface than musl, with complete behavior for the
 functions quartz publishes.
