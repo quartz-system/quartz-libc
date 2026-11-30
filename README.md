@@ -17,4 +17,7 @@ OS facilities such as service supervision sit behind quartz interfaces
 implemented by [quartz-core](https://github.com/quartz-os-org/quartz-core).
 The reference image assembles the tested component revisions.
 
+Applications use the separate [libquartz](https://github.com/quartz-os-org/libquartz)
+library for OS services such as service management and desktop notifications.
+
 Status: design only. The exported ABI and implementation are pending.
