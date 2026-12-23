@@ -118,3 +118,7 @@ Dynamic loading, the wider POSIX interface, and GNOME integration remain
 open. The mica sysroot configured a static libffi 3.4.8 build. Compiling
 libffi still requires mount-table support and additional stdio interfaces.
 The quartz GNOME image continues to use glibc.
+
+## License
+
+mica is distributed under the [MIT License](LICENSE).
